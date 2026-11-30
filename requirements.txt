@@ -1,0 +1,9 @@
+numpy
+scipy
+PySide6
+pyqtgraph
+pyadi-iio
+# Opzionali:
+#   matplotlib   -> esportazione immagine del frame nel transponder (Treno/Maschere)
+#   pyModeS      -> decodifica Comm-B (BDS) estesa nel transponder
+# Ettus USRP (ILS/VOR/MLS via UHD): apt install uhd-host python3-uhd
